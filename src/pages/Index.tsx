@@ -166,8 +166,8 @@ const Index = () => {
             <div>
               <h4 className="mb-3 font-display text-lg text-foreground">CONNECT</h4>
               <div className="flex items-center gap-3">
-                <a href="#" className="flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-primary">
-                  <Instagram className="h-4 w-4" /> @thicktoripped
+                <a href="https://www.instagram.com/cafe.thick.to.ripped?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-primary">
+                  <Instagram className="h-4 w-4" /> @cafe.thick.to.ripped
                 </a>
               </div>
               <Link to="/dashboard" className="mt-4 inline-block text-xs text-muted-foreground/50 transition-colors hover:text-muted-foreground">

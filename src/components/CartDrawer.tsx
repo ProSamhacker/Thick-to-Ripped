@@ -15,6 +15,19 @@ const CartDrawer = ({ open, onOpenChange }: CartDrawerProps) => {
   const [orderSent, setOrderSent] = useState(false);
 
   const handleCheckout = () => {
+    // Generate WhatsApp Message
+    let message = "🔥 *New Order - Café Thick to Ripped* 🔥\n\n";
+    items.forEach((item) => {
+      message += `▪ ${item.quantity}x ${item.name} (₹${item.price * item.quantity})\n`;
+    });
+    message += `\n*Total Macros:* ${totalProtein}g Protein | ${totalCarbs}g Carbs | ${totalFat}g Fat\n`;
+    message += `*Total Amount:* ₹${totalPrice}\n\n`;
+    message += `Sending this from the web app! 💪`;
+
+    const encodedMessage = encodeURIComponent(message);
+    const phoneNumber = "917756021209"; 
+    window.open(`https://wa.me/${phoneNumber}?text=${encodedMessage}`, "_blank");
+
     setOrderSent(true);
     setTimeout(() => {
       clearCart();
