@@ -85,4 +85,19 @@
   .brand-glow {
     box-shadow: 0 0 20px hsl(45 92% 53% / 0.3), 0 0 40px hsl(45 92% 53% / 0.1);
   }
+
+  /* Aggressive overrides for Pannellum to keep background clean */
+  #hero-panorama,
+  div.pnlm-container {
+    background: transparent !important;
+  }
+
+  div[class*="pnlm-load-box"],
+  div[class*="pnlm-lbox"] {
+    display: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    z-index: -9999 !important;
+    pointer-events: none !important;
+  }
 }
